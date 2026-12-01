@@ -1,4 +1,3 @@
-
 services:
   web:
     build: ./web
@@ -14,4 +13,8 @@ services:
     ports:
       - "8081:80"
     volumes:
-      - ./storage/images:/usr/local/apache2/htdocs/images:ro
+      - parking-images:/usr/local/apache2/htdocs/images:ro
+
+volumes:
+  parking-images:
+    name: parking-images
